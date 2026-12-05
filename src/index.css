@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import "tailwindcss";
+
+@theme {
+
+  /* === Typography & Fonts === */
+  
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+
+
+  /* === Layout === */
+  
+  /* Section Spacing */
+  --spacing-section-y: 6rem;
+
+  /* Container Widths */
+  --container-content-sm: 56rem;
+  --container-content-md: 64rem;
+  --container-content-lg: 72rem;
+  --container-content-xl: 80rem;
+
+
+  /* === Colors === */
+
+  /* Brand */
+  --color-brand-brown: #3C2C1D;
+  --color-brand-green: #2E5C40;
+  --color-brand-green-dark: #234833;
+  --color-brand-orange: #C8741A;
+  --color-brand-orange-dim: #A95E16;
+
+  /* Text */
+  --color-ink: #1c1917;
+  --color-ink-warm: #3F342D;
+  --color-muted: #57534e;
+
+  /* Surfaces & Borders */
+  --color-surface-border-color: #D8CCBB;
+  --color-surface-card-color: #FFFDF9;
+  --color-surface-dark-color: #E6DCCB;
+  --color-surface-light-color: #F8F4ED;
+  --color-surface-mid-color: #EFE7DA;
+  --color-surface-page-color: #FAF7F2;
+  --color-surface-soft-color: #e7e5e4;
+
+  /* Contrast */
+  --color-contrast-white: #ffffff;
+
+  /* Status/Special */
+  --color-warning-border-color: #fee2e2;
+  --color-warning-soft-color: #fef2f2;
+  --color-warning-text-color: #991b1b;
+  --color-success-text-color: #d1fae5;
+  --color-success-soft-color: #ecfdf5;
+  --color-tip-border-color: #fef3c7;
+  --color-tip-icon-color: #f59e0b;
+  --color-tip-soft-color: #fffbeb;
+  --color-tip-text-color: #78350f;
+
+  /* Shadows */
+  --shadow-green-glow: 0 0 20px rgba(46, 92, 64, 0.45);
+  --shadow-orange-glow: 0 0 30px rgba(200, 116, 26, 0.5);
+}
+
+body {
+  background-color: var(--color-surface-page-color);
+  color: var(--color-ink);
+  line-height: 1.6;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand-orange);
+  outline-offset: 3px;
+}
+
